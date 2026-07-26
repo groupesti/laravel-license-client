@@ -1,0 +1,53 @@
+{
+    "name": "groupesti/laravel-license-client",
+    "description": "Client SDK for groupesti/laravel-license: offline token verification and automatic real-time heartbeat for licensed Laravel applications.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "license", "client", "sdk", "jwt", "heartbeat"],
+    "homepage": "https://github.com/groupesti/laravel-license-client",
+    "authors": [
+        {
+            "name": "Richard Simard",
+            "email": "richard.simard@groupesti.com",
+            "homepage": "https://groupesti.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-openssl": "*",
+        "ext-sodium": "*",
+        "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/http": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/cache": "^11.0 || ^12.0 || ^13.0",
+        "illuminate/console": "^11.0 || ^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LicenseClient\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LicenseClient\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LicenseClient\\Providers\\LicenseClientServiceProvider"
+            ],
+            "aliases": {
+                "License": "LicenseClient\\Facades\\License"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
