@@ -1,5 +1,12 @@
 # Laravel License Client
 
+<p align="center">
+    <a href="https://github.com/groupesti/laravel-license-client/actions/workflows/tests.yml"><img src="https://github.com/groupesti/laravel-license-client/actions/workflows/tests.yml/badge.svg" alt="Build Status"></a>
+    <a href="https://packagist.org/packages/groupesti/laravel-license-client"><img src="https://img.shields.io/packagist/dt/groupesti/laravel-license-client" alt="Total Downloads"></a>
+    <a href="https://packagist.org/packages/groupesti/laravel-license-client"><img src="https://img.shields.io/packagist/v/groupesti/laravel-license-client" alt="Latest Stable Version"></a>
+    <a href="https://packagist.org/packages/groupesti/laravel-license-client"><img src="https://img.shields.io/packagist/l/groupesti/laravel-license-client" alt="License"></a>
+</p>
+
 Client SDK for [`groupesti/laravel-license`](https://github.com/groupesti/laravel-license):
 verify a signed license token **offline**, and — when the license requires it —
 run the **real-time heartbeat** against the licensing server automatically.
